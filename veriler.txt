@@ -1,0 +1,26 @@
+1006|Şeker Portakalı|Jose Mauro de Vasconcelos|Dünya Klasikleri|100|85.0
+1007|Harry Potter ve Felsefe Taşı|J.K. Rowling|Fantastik|87|200.0
+1008|Sefiller|Victor Hugo|Dünya Klasikleri|42|190.0
+1009|Da Vinci Şifresi|Dan Brown|Gerilim|100|130.0
+1010|Dönüşüm|Franz Kafka|Modern Klasikler|100|60.0
+1012|Hayvan Çiftliği|George Orwell|Hiciv|51|75.0
+1013|Saatleri Ayarlama Enstitüsü|Ahmet Hamdi Tanpınar|Roman|76|160.0
+1014|Yüzüklerin Efendisi: Yüzük Kardeşliği|J.R.R. Tolkien|Fantastik|48|220.0
+1015|Fareler ve İnsanlar|John Steinbeck|Dünya Klasikleri|26|65.0
+1017|Savaş ve Barış|Lev Tolstoy|Tarihi Roman|100|150.0
+1018|Küçük Prens|Antoine de Saint-Exupéry|Çocuk/Felsefe|27|50.0
+1021|Robinson Crusoe|Daniel Defoe|Macera|25|85.0
+1004|Simyacı|Paulo Coelho|Roman|100|110.0
+1001|Kürk Mantolu Madonna|Sabahattin Ali|Roman|29|160.0
+1011|İnce Memed 1|Yaşar Kemal|Roman|100|145.0
+1016|Uçurtma Avcısı|Khaled Hosseini|Roman|48|115.0
+1019|Tutunamayanlar|Oğuz Atay|Roman|100|175.0
+1005|Nutuk|Mustafa Kemal Atatürk|Tarih|23|125.0
+1002|Suç ve Ceza|Fyodor Dostoyevski|Dünya Klasikleri|54|120.0
+1003|Kaşağı|Ömer Seyfettin|Roman|38|120.0
+1022|Satranç|Stefan Zweig|Modern Klasikler|27|150.0
+1023|Dune|Frank Herbert|Bilim Kurgu|85|125.0
+1024|Çalıkuşu|Reşat Nuri Güntekin|Türk Klasikleri|18|95.0
+1025|1984|George Orwell|Distopya|70|100.0
+55555|sdfsdf|sdfsdf|taha|100|5000.0
+1020|Siyah diş|Jack London|Macera|100|70.0
